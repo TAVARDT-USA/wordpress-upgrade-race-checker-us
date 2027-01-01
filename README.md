@@ -185,4 +185,4 @@ Released under the MIT License. See [LICENSE](LICENSE) for full details.
 
 ***
 
-© 2026 TAVARDT. All rights reserved.
+© 2027 TAVARDT. All rights reserved.
